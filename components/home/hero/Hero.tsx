@@ -18,18 +18,18 @@ export const Hero = () => {
           </Reveal>
           <Reveal>
             <h2 className={styles.subTitle}>
-              I&apos;m a <span>Backend Developer</span>
+              I&apos;m a <span>Software Engineer</span>
             </h2>
           </Reveal>
           <Reveal>
             <p className={styles.aboutCopy}>
-              I&apos;ve spent the last 3 years building and scaling applications for
-              some pretty cool companies and individuals. I also create interesting self projects on my spare time.
-              Let&apos;s connect!
+              I&apos;m a Python and AWS engineer with 3.5+ years of experience building
+              scalable backend services, event-driven APIs, and full-stack applications.
+              I focus on production reliability, clean architecture, and measurable impact.
             </p>
           </Reveal>
           <Reveal>
-            <OutlineButton onClick={() => window.open("/Krishnakant_Backend_Developer_Python_AWS.pdf")}>
+            <OutlineButton onClick={() => window.open("/Krishnakant_Mishra_Resume.pdf")}>
               My resume
             </OutlineButton>
           </Reveal>
@@ -43,7 +43,7 @@ export const Hero = () => {
           <Image
             src={Profile}
             priority
-            alt="Krishnakant | Backend Developer"
+            alt="Krishnakant Mishra | Software Engineer"
           />
         </motion.div>
       </div>

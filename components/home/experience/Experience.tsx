@@ -15,14 +15,14 @@ export const Experience = () => {
 const experience = [
   {
     title: "The Access Group",
-    position: "Python AWS Developer",
+    position: "Software Engineer - Backend (Python, AWS)",
     time: "Jan 2024 - Present",
-    location: "Surat, Gujarat",
+    location: "STAAH",
     description: (
       <>
-        <b>Architected</b> core backend logic for <b>MemberRate, TravelAgent, and GuestwiseRate</b> modules, enabling tiered pricing and agent-specific flows.
-        Engineered a production-level <b>Hotel Booking System</b> and serverless workflows handling <span style={{ color: "var(--brand)" }}>real-time</span>
-        booking and inventory for <b>5000+ hotels</b>. Optimized performance via <b>Redis</b> and maintained robust <b>CI/CD pipelines</b>.
+        Engineered and scaled backend services for a global channel management platform across <b>10,000+ hotels</b>, supporting real-time search, pricing, and reservations.
+        Built event-driven REST APIs and serverless microservices with <b>Python, FastAPI, AWS Lambda, API Gateway, and DynamoDB</b>.
+        Owned production RCA, CloudWatch and Azure Application Insights monitoring, secure payment Lambda workflows, and unit/integration testing across CI/CD releases.
       </>
     ),
     companyLink: "https://www.theaccessgroup.com/en-gb/",
@@ -32,14 +32,14 @@ const experience = [
       "DynamoDB",
       "API Gateway",
       "FastAPI",
+      "DynamoDB",
       "S3",
-      "EFS",
-      "MongoDB",
-      "Redis",
-      "GitHub",
+      "SQS",
+      "CloudWatch",
+      "IAM",
+      "SAM",
       "CI/CD",
       "Azure",
-      "AWS EC2",
     ],
   },
   {
@@ -49,9 +49,8 @@ const experience = [
     location: "Surat, Gujarat",
     description: (
       <>
-        Developed and maintained <b>scalable RESTful APIs</b> using <b>Node.js, Express, and MongoDB</b>.
-        Collaborated on <b>Full Stack</b> initiatives to integrate complex frontend logic with secure backend services,
-        improving system efficiency and user engagement.
+        Built and maintained <b>RESTful APIs</b> using <b>Node.js, Express.js, and MongoDB</b>, integrating backend endpoints with frontend application flows.
+        Resolved production bugs, improved API reliability, and shipped features through structured Git workflows.
       </>
     ),
     companyLink: "https://www.owytechnosys.com/",
@@ -64,19 +63,5 @@ const experience = [
       "MongoDB",
       "Git",
     ],
-  },
-  {
-    title: "Owy Technosys",
-    position: "Software Services Support",
-    time: "Sept 2021 - Sept 2022",
-    location: "Surat, Gujarat",
-    description: (
-      <>
-        Resolved complex <b>technical issues</b> and provided high-level support for software services.
-        Acted as a <b>technical liaison</b> between clients and engineers to ensure 100% resolution of reported bugs.
-      </>
-    ),
-    companyLink: "https://www.owytechnosys.com/",
-    tech: ["Technical Support", "Client Communication", "Troubleshooting"],
   },
 ];

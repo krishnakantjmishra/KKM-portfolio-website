@@ -14,18 +14,21 @@ export const Stats = () => {
           <div className={styles.statGrid}>
             <span className="chip">Python</span>
             <span className="chip">FastAPI</span>
-            <span className="chip">AWS</span>
+            <span className="chip">Django</span>
+            <span className="chip">AsyncIO</span>
+            <span className="chip">Celery</span>
             <span className="chip">AWS Lambda</span>
-            <span className="chip">DynamoDB</span>
             <span className="chip">API Gateway</span>
+            <span className="chip">DynamoDB</span>
             <span className="chip">AWS S3</span>
-            <span className="chip">Azure</span>
+            <span className="chip">SQS</span>
+            <span className="chip">CloudWatch</span>
+            <span className="chip">PostgreSQL</span>
+            <span className="chip">MongoDB</span>
             <span className="chip">Redis</span>
             <span className="chip">Docker</span>
             <span className="chip">Linux</span>
-            <span className="chip">Postman</span>
             <span className="chip">Git</span>
-            <span className="chip">GitHub</span>
             <span className="chip">CI/CD</span>
           </div>
         </div>

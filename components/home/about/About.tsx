@@ -13,32 +13,27 @@ export const About = () => {
         <div>
           <Reveal>
             <p className={`${styles.aboutText} ${styles.highlightFirstLetter}`}>
-              Hey! I&apos;m Krishnakant Mishra, a Backend Engineer with a strong computer science background and practical experience building cloud-native backend systems.
+              Hey! I&apos;m Krishnakant Mishra, a Software Engineer specializing in Python, AWS, and full-stack development.
             </p>
           </Reveal>
           <Reveal>
             <p className={styles.aboutText}>
-              I hold a BSc and MSc in Computer Science and started my industry journey during my MSc by working part-time at a tech company, where I gained experience with Node.js, Express, and frontend integration. I later completed a 6-month internship focused on Python and AWS, and continued working as a full-time backend developer.
+              I have 3.5+ years of experience building scalable backend services and REST APIs with Python, FastAPI, Django, and AWS. My work spans microservices, database design, production debugging, automated testing, CI/CD, and end-to-end feature delivery.
             </p>
           </Reveal>
           <Reveal>
             <p className={styles.aboutText}>
-              My professional experience includes building and maintaining Core APIs, implementing backend business logic, and working extensively with AWS services such as Lambda, DynamoDB, API Gateway, S3, and EFS. I&apos;ve been involved in designing backend workflows with a strong emphasis on scalable, performance, and reliability.
+              At STAAH, I develop event-driven serverless systems that support real-time search, pricing, inventory synchronization, and reservations across 10,000+ hotels. I work across AWS Lambda, API Gateway, DynamoDB, S3, SQS, and CloudWatch.
             </p>
           </Reveal>
           <Reveal>
             <p className={styles.aboutText}>
-              In addition to core backend development, I&apos;ve worked with FastAPI, Redis, MongoDB, GitHub-based workflows, and CI/CD pipelines, and have exposure to Azure and cloud deployment practices.
+              I also bring experience with PostgreSQL, MongoDB, Redis, Docker, GitHub Actions, Azure Application Insights, and AI-assisted code validation. I value clear ownership, strong observability, and disciplined production practices.
             </p>
           </Reveal>
           <Reveal>
             <p className={styles.aboutText}>
-              Outside of my professional role, I build and deploy end-to-end projects using Django, FastAPI, PostgreSQL, Docker, and AWS EC2, where I handle backend architecture, database design, containerization, and deployment.
-            </p>
-          </Reveal>
-          <Reveal>
-            <p className={styles.aboutText}>
-              I&apos;m currently focused on strengthening backend architecture, cloud-native development, and DevOps fundamentals, with the goal of growing into a Backend + DevOps specialist capable of building and operating production-grade systems.
+              Outside work, I build complete systems across React, Django, FastAPI, PostgreSQL, WebSockets, Docker, and AWS—covering architecture, implementation, testing, deployment, and operations.
             </p>
           </Reveal>
           <Reveal>

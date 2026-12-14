@@ -39,22 +39,15 @@ const education = [
     {
         title: "J.P.Dawar Institute of information science and technology (VNSGU)",
         time: "2022 - 2024",
-        degree: "Msc ICT",
+        degree: "M.Sc. in IT",
         location: "Surat, Gujarat",
-        description: "Focusing on advanced information and communication technologies.",
+        description: "Postgraduate studies in information technology.",
     },
     {
         title: "Shree Ramkrishna Institute of Computer Education and Applied Sciences",
         time: "2019 - 2022",
-        degree: "Bsc Computer Science",
+        degree: "B.Sc. in Computer Science",
         location: "Athwagate, Surat",
-        description: "Completed with distinction. Foundations in software engineering and data structures.",
-    },
-    {
-        title: "M T Jariwala High School",
-        time: "2017 - 2019",
-        degree: "HSC (Science - Maths Stream)",
-        location: "Athwagate, Surat",
-        description: "Focusing on core science and mathematics.",
+        description: "Foundations in software engineering, computer science, and data structures.",
     },
 ];

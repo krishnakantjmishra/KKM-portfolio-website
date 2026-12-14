@@ -27,7 +27,7 @@ export const Contact = () => {
         </Reveal>
         <Reveal width="100%">
           <div className={styles.contactEmailWrapper}>
-            <Link href="mailto:krishnakantmishra.dev@gmail.com">
+            <Link href="mailto:yashmishra9925@gmail.com">
               <div className={styles.contactEmail}>
                 <AiFillMail size="2.4rem" />
                 <span>Send Email</span>

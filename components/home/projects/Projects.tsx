@@ -8,8 +8,8 @@ import { AiOutlineArrowRight } from "react-icons/ai";
 
 export const Projects = () => {
   const [isCollegeModalOpen, setIsCollegeModalOpen] = useState(false);
-  const featuredProjects = projects.slice(0, 2);
-  const collegeProjects = projects.slice(2);
+  const featuredProjects = projects.slice(0, 3);
+  const collegeProjects = projects.slice(3);
 
   return (
     <section className="section-wrapper" id="projects">
@@ -23,7 +23,7 @@ export const Projects = () => {
 
       <div style={{ marginTop: "3.2rem", display: "flex", justifyContent: "center" }}>
         <OutlineButton onClick={() => setIsCollegeModalOpen(true)}>
-          View College Projects <AiOutlineArrowRight />
+          Explore More Projects <AiOutlineArrowRight />
         </OutlineButton>
       </div>
 
@@ -42,27 +42,25 @@ const projects = [
     imgSrc: "/Project2.png",
     code: "https://github.com/krishnakantjmishra",
     projectLink: "https://www.swiftbook.io/inst/#/home?propertyId=2",
-    tech: ["Python", "AWS Lambda", "API Gateway", "DynamoDB", "FastAPI"],
+    tech: ["Python", "AWS", "FastAPI", "Lambda", "DynamoDB"],
     description: (
       <>
-        Backend developer for a production-level hospitality management platform scaling to <b>5000+ hotels</b>.
-        Architected an end-to-end booking system and engineered core modules including <b>MemberRate, TravelAgent, and GuestwiseRate</b> using <b>Python and AWS Lambda</b>.
+        Core production booking and rate engine used by a global hospitality platform serving <b>10,000+ hotels</b>.
+        Built pricing, availability, booking verification, and conflict detection workflows with <b>Python and AWS serverless services</b>.
       </>
     ),
     modalContent: (
       <>
         <p>
-          I architected and developed a comprehensive end-to-end hotel booking
-          system that manages the entire lifecycle from search to final
-          confirmation. This platform facilitates direct reservations and
-          revenue growth for <span style={{ color: "var(--brand)" }}>5000+ hotels</span> globally.
+          SwiftBook is a production hospitality platform that manages real-time
+          search, inventory synchronization, pricing, and reservations across
+          <span style={{ color: "var(--brand)" }}> 10,000+ hotels</span>.
         </p>
         <p>
-          Key contributions include engineered core business logic for
-          <b> MemberRate</b>, <b>TravelAgent</b>, and <b>GuestwiseRate</b>
-          modules, enabling tiered pricing, specialized agent workflows, and
-          guest-specific booking rules. I leveraged <b>AWS Lambda</b> for serverless microservices and implemented <b>Redis</b> caching for sub-second search
-          performance.
+          My contributions cover <b>Member Rate</b>, <b>Travel Agent Rate</b>,
+          <b> Guestwise Rate</b>, and <b>Booking Verification</b>. The implementation
+          includes real-time availability checks, conflict detection, and strict
+          rate validation to prevent double bookings and pricing mismatches.
         </p>
       </>
     ),
@@ -72,11 +70,12 @@ const projects = [
     imgSrc: "/Hotelprojectss.png",
     code: "https://github.com/krishnakantjmishra",
     projectLink: "http://16.171.138.117/",
-    tech: ["Django", "React", "AWS S3", "AWS EC2", "Nginx", "PostgreSQL"],
+    tech: ["Django", "FastAPI", "React", "PostgreSQL", "AWS S3", "Nginx"],
     description: (
       <>
-        Developed a full-stack system featuring an <b>OTP-based login-free</b> booking flow.
-        Leveraged <b>AWS S3</b> for storage and deployed on <b>AWS EC2</b> with <b>Nginx and Gunicorn</b>.
+        Architected a full-stack booking platform with <b>OTP-based guest authentication</b>
+        and an admin portal for properties, rooms, pricing, and inventory.
+        Used <b>AWS S3</b>, EC2, Nginx, and Gunicorn for storage and deployment.
       </>
     ),
     modalContent: (
