@@ -35,7 +35,7 @@ export const MyLinks = () => {
         animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.5, delay: 0.3 }}
       >
-        <Link href="http://16.171.138.117/" target="_blank" rel="nofollow">
+        <Link href="https://hotel-booking-system-gamma-blond.vercel.app/" target="_blank" rel="nofollow">
           <AiOutlineGlobal size="2.4rem" />
         </Link>
       </motion.span>

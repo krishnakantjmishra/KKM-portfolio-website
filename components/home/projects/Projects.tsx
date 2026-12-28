@@ -68,27 +68,26 @@ const projects = [
   {
     title: "Hotel Booking System",
     imgSrc: "/Hotelprojectss.png",
-    code: "https://github.com/krishnakantjmishra",
-    projectLink: "http://16.171.138.117/",
-    tech: ["Django", "FastAPI", "React", "PostgreSQL", "AWS S3", "Nginx"],
+    code: "https://github.com/krishnakantjmishra/hotel-booking-system",
+    projectLink: "https://hotel-booking-system-gamma-blond.vercel.app/",
+    tech: ["Django", "FastAPI", "React", "PostgreSQL", "Supabase"],
     description: (
       <>
-        Architected a full-stack booking platform with <b>OTP-based guest authentication</b>
-        and an admin portal for properties, rooms, pricing, and inventory.
-        Used <b>AWS S3</b>, EC2, Nginx, and Gunicorn for storage and deployment.
+        Built a hotel booking platform where guests can search by date, reserve rooms,
+        and manage bookings with an <b>email OTP</b>. Staff manage rates, inventory,
+        and photos through an admin portal.
       </>
     ),
     modalContent: (
       <>
         <p>
-          Key technical achievements include optimizing image storage with <b>AWS S3</b>
-          (with support for HEIC/AVIF formats), implementing a secure login
-          system for admins using <b>JWT</b>, and deploying the application on
-          <b> AWS EC2</b> with Nginx and Gunicorn.
+          <b>Django REST Framework</b> handles reservations and staff authentication.
+          A <b>FastAPI</b> service checks room inventory for each night of a stay.
         </p>
         <p>
-          The backend is built with <b>Django Rest Framework</b>, while the frontend
-          utilizes <b>React</b> for a dynamic and responsive user experience.
+          The React frontend runs on Vercel and both APIs run on Render.
+          Supabase hosts PostgreSQL and serves hotel and room photos through
+          its S3-compatible storage.
         </p>
       </>
     ),
